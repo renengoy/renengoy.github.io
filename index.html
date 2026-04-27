@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MNR PRO </title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+    #intro {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #001F3F;
+      color: #FFD700;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 1.5em;
+      padding: 20px;
+      z-index: 9999;
+    }
+    #intro button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #FFD700;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Message de présentation -->
+  <div id="intro">
+    <div>
+      <p><strong>MNR</strong> est une plateforme conçue et développée par René Ngoy à l’âge de 19 ans, avec pour mission d’aider sa communauté à générer des revenus en ligne.</p>
+      <button onclick="hideIntro()">Entrer sur la plateforme</button>
+    </div>
+  </div>
+  <!-- Contenu principal de ta plateforme -->
+  <div id="mainContent" style="display:none;">
+    <!-- Ici tu mets ton code de la plateforme -->
+    <h1>Bienvenue sur MNR</h1>
+    <p>Contenu de la plateforme...</p>
+  </div>
+  <script>
+    // Fonction pour cacher le message et afficher la plateforme
+    function hideIntro() {
+      document.getElementById("intro").style.display = "none";
+      document.getElementById("mainContent").style.display = "block";
+    }
+  </script>
+
+    <style>
+
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #051a05; color: #fff; overflow-x: hidden; }
+
+        .app { max-width: 400px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; background: #431064e8; position: relative; }
+
+        .header { background: #000; padding: 20px; text-align: center; border-bottom: 3px solid #2ecc71; border-radius: 0 0 20px 20px; }
+
+        .crash-title { font-size: 30px; font-weight: 900; color: #ffcc00; text-transform: uppercase; margin-top: 5px; text-shadow: 2px 2px #000; }
+        .content { padding: 15px; flex: 1; padding-bottom: 90px; overflow-y: auto; }
+
+        .card { background: #602a8b8f; border-radius: 15px; padding: 15px; margin-bottom: 15px; border: 1px solid rgba(46, 204, 113, 0.2); position: relative; }
+
+        .time-badge { position: absolute; top: 10px; right: 10px; background: #429b0f; color: #000; padding: 2px 8px; border-radius: 5px; font-size: 11px; font-weight: bold; }
+
+        .btn { background: #2ecc71; color: #000; border: none; padding: 14px; width: 100%; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: 10px; text-transform: uppercase; text-decoration: none; display: block; text-align: center; box-sizing: border-box; }
+
+        
+
+        /* Style spécifique pour le bouton Service Client réduit */
+
+        .btn-wa { background: #e74c3c; color: #fff; width: 70%; margin-left: auto; margin-right: auto; padding: 10px; font-size: 14px; }
+.btn-wa { background: #e74c3c; color: #fff; width: 70%; margin-left: auto; margin-right: auto; padding: 10px; font-size: 14px; }
+
+        
+
+        .btn-group { background: #0088cc; color: #fff; }
+
+        .btn-back { background: #444; color: #fff; margin-top: 10px; }
+
+        
+
+        .nav { position: fixed; bottom: 0; width: 100%; max-width: 400px; display: flex; background: #000; padding: 10px 0; border-top: 2px solid #2ecc71; z-index: 1000; }
+
+        .nav-item { flex: 1; text-align: center; font-size: 11px; color: #888; cursor: pointer; }
+
+        .active { color: #2ecc71; }
+        .timer-display { background: rgba(0,0,0,0.5); border: 1px solid #ffcc00; color: #ffcc00; padding: 8px; border-radius: 8px; text-align: center; margin-top: 10px; font-weight: bold; font-family: monospace; }
+
+        .input-style { width: 100%; padding: 12px; margin: 8px 0; border-radius: 8px; border: 1px solid #2ecc71; background: #051a05; color: #fff; box-sizing: border-box; outline: none; }
+
+        
+
+        /* Système de Notification Flash */
+
+        #notification-box { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 3000; width: 90%; max-width: 350px; pointer-events: none; }
+
+        .toast-notif {
+            background: rgba(0, 0, 0, 0.95); border-left: 5px solid #2ecc71; color: #fff; padding: 12px; border-radius: 8px; margin-bottom: 10px; font-size: 13px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            animation: slideIn 0.5s ease-out, fadeOut 0.5s ease-in 4.5s forwards; display: flex; align-items: center; gap: 10px;
+        }
+        @keyframes slideIn { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+        </style>
+        </head>
+        <body>
+             <div id="notification-box"></div>
+             <div class="app">
+                <div class="header">
+                    <h1 style="margin: 0; color: #2ecc71;font-size: 16px;">RDC MONEY FLASH</h1>
+                    <div class="crash-title">GAGNER L’ARGENT</div>
+                    </div>
+                    <div id="main" class="content"></div>
+                    <nav class="nav">
+            <div class="nav-item active" id="n-home" onclick="show('home')"><i data-lucide="home"></i><br>Menu</div>
+            <div class="nav-item" id="n-ref" onclick="show('ref')"><i data-lucide="users"></i><br>Parrainage</div>
+            <div class="nav-item" id="n-pay" onclick="show('pay')"><i data-lucide="wallet"></i><br>Versement</div>
+            <div class="nav-item" id="n-acc" onclick="show('acc')"><i data-lucide="user-circle"></i><br>Profil</div>
+
+        </nav>
+
+    </div>
+
+    <script>
+
+        let balance = parseFloat(localStorage.getItem('balance_rdc')) || 0;
+
+        let activeInvests = JSON.parse(localStorage.getItem('active_invests')) || {};
+
+        const plans = [
+
+            { id: 1, n: "FLASH 1", m: 20000, r: 60000, d: 1800, label: "30 MIN" },
+
+            { id: 2, n: "FLASH 2", m: 40000, r: 120000, d: 1800, label: "30 MIN" },
+
+            { id: 3, n: "FLASH 3", m: 50000, r: 150000, d: 1800, label: "30 MIN" },
+
+            { id: 4, n: "FLASH 4", m: 100000, r: 350000, d: 1800, label: "30 MIN" },
+
+            { id: 5, n: "FLASH 5", m:200000, r: 650000, d: 1800, label: "30 MIN" },
+
+            { id: 6, n: "FLASH 6", m: 500000, r: 1800000, d: 1800, label: "30 MIN" },
+
+            { id: 7, n: "FLASH 7", m: 1000000, r: 3000000, d: 3600, label: "1 HEURE" },
+{ id: 8, n: "FLASH 8", m: 2000000, r: 4500000, d: 7200, label: "2 HEURES" },
+
+            { id: 9, n: "FLASH 9", m: 2500000, r: 7000000, d: 10800, label: "3 HEURES" },
+
+            { id: 10, n: "FLASH 10", m: 3000000, r: 8000000, d: 14400, label: "4 HEURES" }
+
+        ];
+
+        const names = [
+
+            "Herkis", "Divine", "David", "Naomie", "Bijou", "Christian", "Yves", "Sarah", "Plam's", "Joel",
+
+            "Victoire", "Joël", "Esther", "Idris", "Dorcas", "Emma", "Naomie","Belinda", "Patrick",
+ "Jonathan", "Clarisse", "Moïse", "Ruth", "Gédéon", "Falonne", "Crispin", "Nday", "Macia"
+
+        ];
+
+        function spawnNotification() {
+
+            const box = document.getElementById('notification-box');
+
+            if(!box) return;
+
+            const name = names[Math.floor(Math.random() * names.length)];
+
+            const isWithdraw = Math.random() > 0.5;
+
+            const amount = isWithdraw ? (Math.floor(Math.random() * 80) + 5) * 5000 : (Math.floor(Math.random() * 40) + 2) * 10000;
+const action = isWithdraw ? "a retiré" : "a misé";
+
+            const color = isWithdraw ? "#ffcc00" : "#2ecc71";
+
+            
+
+            const toast = document.createElement('div');
+
+            toast.className = 'toast-notif';
+
+            toast.innerHTML = `<i data-lucide="${isWithdraw ? 'arrow-up-circle' : 'trending-up'}" style="color:${color}"></i> 
+
+                               <span><b>${name}</b> ${action} <b style="color:${color}">${amount.toLocaleString()} FC</b></span>`;
+box.appendChild(toast);
+
+            lucide.createIcons();
+
+            setTimeout(() => toast.remove(), 5000);
+
+        }
+
+        setInterval(spawnNotification, 7000);
+
+        function show(p) {
+
+            const m = document.getElementById('main');
+
+            document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+
+            document.getElementById('n-' + p).classList.add('active');
+
+            if(p=='home') {
+let h = '<h3>MISSIONS FLASH</h3>';
+
+                plans.forEach(plan => {
+
+                    const active = activeInvests[plan.id];
+
+                    h += `<div class="card"><div class="time-badge">${plan.label}</div><h4>${plan.n}</h4>
+
+                        <p>Mise : <b>${plan.m.toLocaleString()} FC</b></p>
+
+                        <p>Retour : <b style="color:#2ecc71">${plan.r.toLocaleString()} FC</b></p>
+
+                        <div id="cont-${plan.id}">${active ? `<div class="timer-display">⌛ <span id="timer-${plan.id}">--:--</span></div>` : 
+
+                        `<button class="btn" onclick="subscribe(${plan.id})">ACTIVER</button>`}</div></div>`;
+});
+
+                m.innerHTML = h;
+
+            } else if(p=='ref') {
+
+                m.innerHTML = `<h3>PARRAINAGE</h3>
+
+                <div class="card" style="text-align:center">
+
+                    <p>Gagnez 5% sur les dépôts de vos amis !</p>
+
+                    <div style="background:#000; padding:15px; border-radius:10px; border:1px dashed #2ecc71; margin:15px 0;"><b>MNR PRO 2026</b></div>
+
+                    <button class="btn" onclick="alert('Lien copié !')">COPIER MON LIEN</button>
+</div>`;
+
+            } else if(p=='pay') {
+
+                m.innerHTML = `<h3>DÉPÔT</h3>
+
+                <div class="card">
+
+                    <p>Choisissez le réseau :</p>
+
+                    <button class="btn" onclick="ouvrirDepot('AIRTEL', '0979795788', 'Nsenga Alma')">AIRTEL MONEY</button>
+
+                    <button class="btn" onclick="ouvrirDepot('M-PESA', '0832332420', 'Idris')">M-PESA</button>
+
+                    <button class="btn" onclick="ouvrirDepot('ORANGE', '0890332660', 'Nadine')">ORANGE MONEY</button>
+
+                </div>`;
+  } else if(p=='acc') {
+
+                m.innerHTML = `<h3>COMPTE</h3>
+
+                <div class="card" style="text-align:center">
+
+                    <p>SOLDE</p>
+
+                    <h1 style="color:#2ecc71; font-size:35px; margin:10px 0;">${balance.toLocaleString()} FC</h1>
+
+                    <button class="btn" onclick="ouvrirRetrait()">RETIRER L'ARGENT</button>
+
+                </div>
+<div style="text-align:center">
+
+                    <a href="https://wa.me/243979795788" class="btn btn-wa" target="_blank">SERVICE CLIENT</a>
+
+                    <a href="https://chat.whatsapp.com/FPS9RSoh20XCdgMbi6CKTY?mode=gi_tblank" class="btn btn-group" style="margin-top: 15px;" target="_blank">GROUPE OFFICIEL</a>
+
+                </div>`;
+            }
+
+            lucide.createIcons();
+
+        }
+function subscribe(id) {
+
+            const p = plans.find(x => x.id === id);
+
+            if(balance < p.m) { alert("Solde insuffisant !"); show('pay'); return; }
+
+            balance -= p.m;
+
+            localStorage.setItem('balance_rdc', balance);
+
+            activeInvests[id] = Date.now() + (p.d * 1000);
+
+            localStorage.setItem('active_invests', JSON.stringify(activeInvests));
+
+            show('home');
+
+        }
+ function ouvrirDepot(n, num, prop) {
+
+            const m = document.getElementById('main');
+
+            m.innerHTML = `<div class="card"><h3>Dépôt ${n}</h3>
+
+            <p>Envoyez au : <b>${num}</b><br><small>Nom : ${prop}</small></p>
+
+            <input type="number" id="amt" class="input-style" placeholder="Montant">
+
+            <input type="text" id="code" class="input-style" placeholder="ID secret (rene)">
+
+            <button class="btn" onclick="validerDepot()">VALIDER</button>
+
+            <button class="btn btn-back" onclick="show('pay')">RETOUR</button></div>`;
+ }
+
+        function validerDepot() {
+
+            const a = parseFloat(document.getElementById('amt').value);
+
+            if(document.getElementById('code').value === "rene") {
+
+                balance += a; localStorage.setItem('balance_rdc', balance);
+
+                alert("Dépôt réussi !"); show('acc');
+
+            } else { alert("Code incorrect !"); }
+  }
+
+        function ouvrirRetrait() {
+
+            const m = document.getElementById('main');
+
+            m.innerHTML = `<div class="card"><h3>RETRAIT</h3>
+
+            <p>Solde disponible : ${balance.toLocaleString()} FC</p>
+
+            <input type="number" id="ramt" class="input-style" placeholder="Montant">
+
+            <input type="text" id="rnum" class="input-style" placeholder="Numéro de réception">
+
+            <button class="btn" onclick="confirmerRetrait()">VALIDER RETRAIT</button>
+<button class="btn btn-back" onclick="show('acc')">RETOUR</button></div>`;
+
+        }
+
+        function confirmerRetrait() {
+
+            const a = parseFloat(document.getElementById('ramt').value);
+
+            if(a <= balance && a >= 5000) {
+
+                balance -= a; localStorage.setItem('balance_rdc', balance);
+
+                alert("Demande de retrait envoyée ! veuillez patienter après 48h avec 15% de frais!"); show('acc');
+
+            } else { alert("Montant invalide."); }
+
+        }
+setInterval(() => {
+
+            plans.forEach(p => {
+
+                const end = activeInvests[p.id];
+
+                if(!end) return;
+
+                const diff = Math.floor((end - Date.now()) / 1000);
+
+                const display = document.getElementById(`timer-${p.id}`);
+
+                if(diff <= 0) {
+balance += p.r; delete activeInvests[p.id];
+
+                    localStorage.setItem('balance_rdc', balance);
+
+                    localStorage.setItem('active_invests', JSON.stringify(activeInvests));
+
+                    alert(`Félicitations ! Plan ${p.n} fini. +${p.r.toLocaleString()} FC`);
+
+                    show('home');
+
+                } else if(display) {
+
+                    const h = Math.floor(diff/3600); const m = Math.floor((diff%3600)/60); const s = diff%60;
+display.innerText = `${h}h ${m}m ${s}s`;
+
+                }
+
+            });
+
+        }, 1000);
+show('home');
+
+    </script>
+</body>
+
+</html>
+
+
